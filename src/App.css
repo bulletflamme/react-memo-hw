@@ -1,0 +1,23 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.task {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.buttons {
+  margin-bottom: 20px;
+}
+
+.regular-box {
+  border: 2px solid red;
+  padding: 10px;
+  display: inline-block;
+}
